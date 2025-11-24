@@ -1,8 +1,8 @@
-Argo CD Multi-Cluster Deployment
+# Argo CD Multi-Cluster Deployment
 
 A complete end-to-end setup demonstrating GitOps-based multi-cluster deployment using Argo CD. This project showcases how to manage multiple Kubernetes clusters from a centralized Argo CD control plane, enabling automated deployments, environment isolation, and secure cluster onboarding.
 
-🚀 Features
+## Features
 
 🌐 Centralized GitOps control plane using Argo CD
 
